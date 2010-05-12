@@ -9,12 +9,12 @@ The plugin for [Vue.js](http://vuejs.org) provides services for making web reque
 - Supports latest Firefox, Chrome, Safari, Opera and IE9+
 - Supports Vue 1.0 & Vue 2.0
 - Compact size 14KB (5.3KB gzipped)
-
+ 
 ## Installation
 You can install it via [yarn](https://yarnpkg.com/) or [NPM](http://npmjs.org/).
 ```
 $ yarn add vue-resource
-$ npm install vue-resource
+$ npm install vue-resource 
 ```
 
 ### CDN
