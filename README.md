@@ -15,7 +15,7 @@ You can install it via [yarn](https://yarnpkg.com/) or [NPM](http://npmjs.org/).
 ```
 $ yarn add vue-resource
 $ npm install vue-resource 
-```
+``` 
 
 ### CDN
 Available on [jsdelivr](https://cdn.jsdelivr.net/npm/vue-resource@1.5.3), [unpkg](https://unpkg.com/vue-resource@1.5.3) or [cdnjs](https://cdnjs.com/libraries/vue-resource).
